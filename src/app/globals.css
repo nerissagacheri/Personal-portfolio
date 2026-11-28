@@ -320,9 +320,9 @@
   pointer-events: none;
   display: grid;
   place-items: center;
-  width: 2.25rem;
-  height: 2.25rem;
-  margin: -1.125rem 0 0 -1.125rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: -0.625rem 0 0 -0.625rem;
   border: 2px solid var(--lime);
   border-radius: 50%;
   opacity: 0;
@@ -338,15 +338,15 @@
   opacity: 1;
 }
 .cursor[data-mode="link"] {
-  width: 3.5rem;
-  height: 3.5rem;
-  margin: -1.75rem 0 0 -1.75rem;
+  width: 2rem;
+  height: 2rem;
+  margin: -1rem 0 0 -1rem;
   background: rgb(204 255 77 / 0.2);
 }
 .cursor[data-mode="label"] {
-  width: 6rem;
-  height: 6rem;
-  margin: -3rem 0 0 -3rem;
+  width: 3.75rem;
+  height: 3.75rem;
+  margin: -1.875rem 0 0 -1.875rem;
   background: var(--lime);
   mix-blend-mode: normal;
 }

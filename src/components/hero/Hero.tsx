@@ -38,7 +38,7 @@ export default function Hero() {
       el.style.setProperty("--r", `${now.r.toFixed(1)}px`);
     };
     const started = performance.now();
-    const radius = () => Math.min(190, Math.max(80, el.clientWidth * 0.12));
+    const radius = () => Math.min(95, Math.max(55, el.clientWidth * 0.065));
     if (reduced) {
       now.r = radius();
       paint();
