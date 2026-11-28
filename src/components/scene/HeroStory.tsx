@@ -106,7 +106,7 @@ export default function HeroStory() {
   const still = <StaticField form={active} />;
 
   return (
-    <section ref={section} className="story t-ink" aria-label="How my thinking evolves" data-src="components/scene/HeroStory.tsx + MorphField.tsx (GLSL)">
+    <section ref={section} className="story t-ink" aria-label="How my thinking evolves">
       <div className="story-stage">
         <div className="story-scene" data-scene={mode}>
           {mode === "static" && still}

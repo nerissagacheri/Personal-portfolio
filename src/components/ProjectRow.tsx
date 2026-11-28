@@ -12,7 +12,6 @@ export default function ProjectRow({ project, heading: Heading = "h3", eager, in
     <article
       className={`work-row ${THEMES[index % THEMES.length]}`}
       style={{ "--i": index } as React.CSSProperties}
-      data-src="components/ProjectRow.tsx"
     >
       <div className="frame">
         {project.image ? (

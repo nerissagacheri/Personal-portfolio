@@ -1,8 +1,6 @@
 import Link from "next/link";
-import ChaosMachine from "@/components/chaos/ChaosMachine";
 import Hero from "@/components/hero/Hero";
 import ProjectRow from "@/components/ProjectRow";
-import Pulse from "@/components/Pulse";
 import HeroStory from "@/components/scene/HeroStory";
 import { projects } from "@/content/projects";
 
@@ -22,25 +20,6 @@ export default function Home() {
         </div>
       </div>
 
-      <section id="break" className="t-ink scroll-mt-0 pb-28 pt-24" aria-labelledby="break-title">
-        <div className="wrap">
-          <div className="reveal mb-6 flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
-            <h2 id="break-title" className="h2 !text-[clamp(2.6rem,5.4vw,5.25rem)]">
-              Break my <span className="em">payment system.</span>
-            </h2>
-            <p className="max-w-[26rem] text-muted">
-              It is a busy night and everything that can go wrong will. Switch a defence off and watch who gets hurt.
-            </p>
-          </div>
-          <ChaosMachine />
-          <p className="mt-10">
-            <Link href="/engineering#ticket" className="link label !text-fg">
-              Now follow a single ticket, step by step →
-            </Link>
-          </p>
-        </div>
-      </section>
-
       <HeroStory />
 
       <section className="section t-cream" aria-labelledby="selected">
@@ -58,15 +37,6 @@ export default function Home() {
               All {projects.length} projects →
             </Link>
           </p>
-        </div>
-      </section>
-
-      <section className="section t-murram" aria-labelledby="proof">
-        <div className="wrap">
-          <h2 id="proof" className="h2 reveal mb-14">
-            Don&apos;t take my word. <span className="em">Take the log.</span>
-          </h2>
-          <Pulse />
         </div>
       </section>
 

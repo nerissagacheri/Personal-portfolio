@@ -4,43 +4,37 @@ import Signature from "./Signature";
 
 export default function Footer() {
   return (
-    <footer className="t-ink" data-src="components/Footer.tsx">
-      <div className="wrap pb-24 pt-20">
-        <p className="display shout font-display">
-          Still <span className="em">becoming.</span>
-        </p>
-        <div className="mt-14 grid gap-12 md:grid-cols-[1fr_auto_auto] md:items-end md:gap-20">
-          <Signature className="w-64 text-accent" />
+    <footer className="t-ink">
+      <div className="wrap pb-6 pt-8">
+        <div className="rule flex flex-wrap items-center justify-between gap-x-10 gap-y-4 pt-6">
+          <div className="flex items-center gap-5">
+            <p className="font-display text-3xl font-extrabold uppercase leading-none [font-stretch:75%]">
+              Still <span className="em">becoming.</span>
+            </p>
+            <Signature className="w-20 text-accent" />
+          </div>
           <nav aria-label="Footer">
-            <p className="label mb-3">Explore</p>
-            <ul className="grid grid-cols-2 gap-x-10 md:grid-cols-1">
+            <ul className="flex flex-wrap gap-x-6">
               {nav.map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href} className="inline-block py-1.5 hover:text-accent">
+                  <Link href={item.href} className="inline-block py-1.5 text-base hover:text-accent">
                     {item.label}
                   </Link>
                 </li>
               ))}
             </ul>
           </nav>
-          <div>
-            <p className="label mb-3">Reach me</p>
-            <p>
-              <a href={`mailto:${profile.email}`} className="link inline-block break-all py-1.5">
-                {profile.email}
-              </a>
-            </p>
-            <p>
-              <a href={profile.github.url} className="link inline-block py-1.5" target="_blank" rel="noopener noreferrer">
-                GitHub ↗
-              </a>
-            </p>
-          </div>
         </div>
-        <div className="label rule mt-16 flex flex-wrap justify-between gap-3 pt-6">
-          <span>© 2026 {profile.name}</span>
-          <span>Built with AI assistance (Claude Code). Press Alt + X to look underneath.</span>
-          <span>An evolving mind · An engineering journey · A world of possibilities</span>
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-x-10 gap-y-2">
+          <span className="label">© 2026 {profile.name}</span>
+          <p className="flex flex-wrap gap-x-6 text-base">
+            <a href={`mailto:${profile.email}`} className="link inline-block break-all py-1.5">
+              {profile.email}
+            </a>
+            <a href={profile.github.url} className="link inline-block py-1.5" target="_blank" rel="noopener noreferrer">
+              GitHub ↗
+            </a>
+          </p>
         </div>
       </div>
     </footer>

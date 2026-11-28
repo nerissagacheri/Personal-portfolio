@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import TicketLab from "@/components/lab/TicketLab";
-import ChaosMachine from "@/components/chaos/ChaosMachine";
 import PageHead from "@/components/PageHead";
 
 const description = "How Nerissa Gacheri approaches engineering, with an interactive model of what happens when a ticket payment goes wrong.";
@@ -78,14 +77,7 @@ export default function Engineering() {
         The questions I am learning to ask at each layer, where I have practised them and what I still need to understand.
       </PageHead>
 
-      <section className="wrap pb-28" aria-labelledby="night-title">
-        <h2 id="night-title" className="h2 mb-10">
-          One bad night, <span className="em">600 buyers.</span>
-        </h2>
-        <ChaosMachine />
-      </section>
-
-      <section id="ticket" className="wrap pb-32" aria-labelledby="lab-title" data-src="components/lab/TicketLab.tsx">
+      <section id="ticket" className="wrap pb-32 pt-20" aria-labelledby="lab-title">
         <div className="reveal mb-12 grid gap-6 lg:grid-cols-2 lg:items-end">
           <h2 id="lab-title" className="h2">
             Follow one ticket.

@@ -14,16 +14,11 @@ npm run typecheck
 
 ## Stack
 
-Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, three.js with React Three Fiber and a custom GLSL point shader, canvas 2D for the simulator. No animation library.
-
-`npm test` runs the tests for the failure simulator (Node 24).
+Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, three.js with React Three Fiber and a custom GLSL point shader. No animation library.
 
 ## The ideas
 
 - **Surface / Underneath:** the first screen has two layers and a lens between them (`src/components/hero/`).
-- **Break my payment system:** a deterministic failure model with four defences (`src/components/chaos/`). Learn `sim.ts` well enough to explain it aloud.
-- **X-ray:** press Alt + X to see which file draws each part, with live figures (`src/components/XRay.tsx`).
-- **The log:** commit counts per day in `src/data/pulse.json`, aggregated from local git history on 27 November 2026. It does not update itself.
 
 ## Where to edit
 
@@ -35,7 +30,6 @@ Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, three.js with Rea
 | Colours, type, layout | `src/app/globals.css` |
 | 3D forms | `src/components/scene/shapes.ts` |
 | Hero lens | `src/components/hero/Hero.tsx` |
-| Failure simulator | `src/components/chaos/sim.ts` |
 | Portrait and screenshots | `public/images/` |
 
 Page copy lives in each `src/app/*/page.tsx`.

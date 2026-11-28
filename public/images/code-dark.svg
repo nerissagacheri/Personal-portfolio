@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" width="940" height="486" viewBox="0 0 940 486">
+<g font-family="Consolas, Menlo, monospace" font-size="14" opacity="0.13" xml:space="preserve">
+<text x="24" y="28" fill="#120b2e">import { useState, useEffect } from "react";</text>
+<text x="24" y="50" fill="#120b2e">import Image from "next/image";</text>
+<text x="24" y="72" fill="#120b2e"></text>
+<text x="24" y="94" fill="#120b2e">export default function Portfolio({ projects }) {</text>
+<text x="24" y="116" fill="#120b2e">&#160;&#160;const [open, setOpen] = useState(false);</text>
+<text x="24" y="138" fill="#120b2e"></text>
+<text x="24" y="160" fill="#120b2e">&#160;&#160;useEffect(() =&gt; {</text>
+<text x="24" y="182" fill="#120b2e">&#160;&#160;&#160;&#160;document.title = "Nerissa Gacheri";</text>
+<text x="24" y="204" fill="#120b2e">&#160;&#160;}, []);</text>
+<text x="24" y="226" fill="#120b2e"></text>
+<text x="24" y="248" fill="#120b2e">&#160;&#160;return (</text>
+<text x="24" y="270" fill="#120b2e">&#160;&#160;&#160;&#160;&lt;main className="portfolio"&gt;</text>
+<text x="24" y="292" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&lt;header&gt;</text>
+<text x="24" y="314" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;nav aria-label="Main"&gt;</text>
+<text x="24" y="336" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;a href="/about"&gt;About&lt;/a&gt;</text>
+<text x="24" y="358" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;a href="/work"&gt;Work&lt;/a&gt;</text>
+<text x="24" y="380" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;/nav&gt;</text>
+<text x="24" y="402" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&lt;/header&gt;</text>
+<text x="24" y="424" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&lt;section id="hero"&gt;</text>
+<text x="24" y="446" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;h1&gt;I build what you see.&lt;/h1&gt;</text>
+<text x="24" y="468" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;Image src="/nega.webp" alt="Nega" /&gt;</text>
+<text x="500" y="28" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;button onClick={() =&gt; setOpen(!open)}&gt;</text>
+<text x="500" y="50" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;{open ? "Close" : "Look underneath"}</text>
+<text x="500" y="72" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;/button&gt;</text>
+<text x="500" y="94" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&lt;/section&gt;</text>
+<text x="500" y="116" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&lt;ul className="projects"&gt;</text>
+<text x="500" y="138" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;{projects.map((project) =&gt; (</text>
+<text x="500" y="160" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;li key={project.slug}&gt;</text>
+<text x="500" y="182" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;h2&gt;{project.name}&lt;/h2&gt;</text>
+<text x="500" y="204" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;p&gt;{project.line}&lt;/p&gt;</text>
+<text x="500" y="226" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;/li&gt;</text>
+<text x="500" y="248" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;))}</text>
+<text x="500" y="270" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&lt;/ul&gt;</text>
+<text x="500" y="292" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&lt;form onSubmit={sendMessage}&gt;</text>
+<text x="500" y="314" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;label htmlFor="name"&gt;Your name&lt;/label&gt;</text>
+<text x="500" y="336" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;input id="name" type="text" required /&gt;</text>
+<text x="500" y="358" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&lt;textarea rows={5} /&gt;</text>
+<text x="500" y="380" fill="#120b2e">&#160;&#160;&#160;&#160;&#160;&#160;&lt;/form&gt;</text>
+<text x="500" y="402" fill="#120b2e">&#160;&#160;&#160;&#160;&lt;/main&gt;</text>
+<text x="500" y="424" fill="#120b2e">&#160;&#160;);</text>
+<text x="500" y="446" fill="#120b2e">}</text>
+</g>
+</svg>

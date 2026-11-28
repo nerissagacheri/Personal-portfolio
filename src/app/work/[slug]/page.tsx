@@ -37,7 +37,7 @@ export default async function CaseStudy({ params }: Props) {
 
   return (
     <article>
-      <div className="t-violet">
+      <div className="case-head t-violet">
       <header className="wrap pb-14 pt-36 md:pt-48">
         <p className="mb-8">
           <Link href="/work" className="link label inline-block py-2">

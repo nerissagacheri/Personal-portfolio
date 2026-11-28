@@ -13,7 +13,7 @@ type Props = {
 
 export default function PageHead({ label, word, em, title, theme, children }: Props) {
   return (
-    <header className={`page-head t-${theme}`} data-src="components/PageHead.tsx">
+    <header className={`page-head t-${theme}`}>
       <div className="wrap">
         <p className="label">{label}</p>
         <h1>

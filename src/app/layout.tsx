@@ -4,7 +4,6 @@ import { Cursor, RevealObserver } from "@/components/Effects";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Transitions from "@/components/Transitions";
-import XRay from "@/components/XRay";
 import { profile, siteUrl } from "@/content/profile";
 import "./globals.css";
 
@@ -64,7 +63,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
         </main>
         <Footer />
-        <XRay />
         <Transitions />
         <Cursor />
         <RevealObserver />

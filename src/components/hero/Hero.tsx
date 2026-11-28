@@ -88,7 +88,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section ref={root} className="hero" data-full={full} data-src="components/hero/Hero.tsx" aria-labelledby="hero-title">
+    <section ref={root} className="hero" data-full={full} aria-labelledby="hero-title">
       {/* Surface */}
       <div className="hero-layer hero-surface">
         <Name />
@@ -135,9 +135,9 @@ export default function Hero() {
             <span>187 of 232 commits</span>
           </Link>
           <div className="hero-actions">
-            <a href="#break" className="btn btn-solid">
-              Break my payment system ↓
-            </a>
+            <Link href="/work" className="btn btn-solid">
+              See my work →
+            </Link>
             <button type="button" className="btn" aria-pressed={full} onClick={() => setFull(!full)}>
               {full ? "Back to the surface" : "Look underneath"}
             </button>
