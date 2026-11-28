@@ -20,6 +20,10 @@ Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, three.js with Rea
 
 - **Surface / Underneath:** the first screen has two layers and a lens between them (`src/components/hero/`).
 
+## Contact form
+
+Messages are sent through Gmail by `src/app/api/contact/route.ts`. It needs a Google app password in `GMAIL_APP_PASSWORD`: in `.env.local` on this computer, and in the environment settings of the host when deployed. The host must run server code (for example Vercel or Netlify). Without the password the form says it could not send and offers the visitor's email app.
+
 ## Where to edit
 
 | What | File |
